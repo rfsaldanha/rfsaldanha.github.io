@@ -17,9 +17,9 @@ Material particulado é um indicador amplamente usado em estudos de saúde públ
 
 Os indicadores de PM foram baixados do Atmosphere Data Store do Copernicus e processados para fornecer três indicadores diários para os municípios brasileiros:
 
--   Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de PM de todas as células que intersectam o município são promediados, resultando no indicador diário mínimo municipal.
--   Valores máximos: para cada limite municipal e dia, os valores horários máximos de PM de todas as células que intersectam o município são promediados, resultando no indicador diário máximo municipal.
--   Valores médios: para cada limite municipal e dia, os valores horários médios de PM de todas as células que intersectam o município são promediados, resultando no indicador diário médio municipal.
+- Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de PM de todas as células que intersectam o município são promediados, resultando no indicador diário mínimo municipal.
+- Valores máximos: para cada limite municipal e dia, os valores horários máximos de PM de todas as células que intersectam o município são promediados, resultando no indicador diário máximo municipal.
+- Valores médios: para cada limite municipal e dia, os valores horários médios de PM de todas as células que intersectam o município são promediados, resultando no indicador diário médio municipal.
 
 Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos computacionais usados para criar as bases estão disponíveis abertamente [aqui](https://github.com/rfsaldanha/camsdata).
 
@@ -27,13 +27,13 @@ As bases estão disponíveis para baixar aqui:
 
 ### PM 2.5
 
--  2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.16374139-green.svg)](https://doi.org/10.5281/zenodo.16374139)
--  jan 2025 - ago 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18552120-green.svg)](https://doi.org/10.5281/zenodo.18552120)
-    
+- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046144-green.svg)](https://doi.org/10.5281/zenodo.22046144)
+- 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049365-green.svg)](https://doi.org/10.5281/zenodo.22049365)
+
 ### PM 10
 
--  2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.16419737-green.svg)](https://doi.org/10.5281/zenodo.16419737)
--  jan 2025 - ago 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18554403-green.svg)](https://doi.org/10.5281/zenodo.18554403)
+- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046233-green.svg)](https://doi.org/10.5281/zenodo.22046233)
+- 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049378-green.svg)](https://doi.org/10.5281/zenodo.22049378)
 
 ## CO
 
@@ -41,33 +41,33 @@ O monóxido de carbono (CO) é um gás produzido principalmente pela combustão 
 
 Os indicadores de CO foram baixados do Atmosphere Data Store do Copernicus e processados para fornecer três indicadores diários para os municípios brasileiros:
 
--   Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de CO de todas as células que intersectam o município são promediados.
--   Valores máximos: para cada limite municipal e dia, os valores horários máximos de CO de todas as células que intersectam o município são promediados.
--   Valores médios: para cada limite municipal e dia, os valores horários médios de CO de todas as células que intersectam o município são promediados.
+- Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de CO de todas as células que intersectam o município são promediados.
+- Valores máximos: para cada limite municipal e dia, os valores horários máximos de CO de todas as células que intersectam o município são promediados.
+- Valores médios: para cada limite municipal e dia, os valores horários médios de CO de todas as células que intersectam o município são promediados.
 
 Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos computacionais usados para criar as bases estão disponíveis abertamente [aqui](https://github.com/rfsaldanha/camsdata).
 
 As bases estão disponíveis para baixar aqui:
 
--  2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18641834-green.svg)](https://doi.org/10.5281/zenodo.18641834)
--  jan 2025 - ago 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18623650-green.svg)](https://doi.org/10.5281/zenodo.18623650)
+- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046238-green.svg)](https://doi.org/10.5281/zenodo.22046238)
+- 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049380-green.svg)](https://doi.org/10.5281/zenodo.22049380)
 
-## NO2 
+## NO2
 
 O dióxido de nitrogênio (NO2) é um poluente atmosférico nocivo gerado principalmente pela combustão de combustíveis fósseis, especialmente por veículos, usinas e atividades industriais. Está relacionado a problemas respiratórios, pois a exposição pode irritar as vias aéreas, reduzir a função pulmonar e aumentar o risco de asma, bronquite e outras doenças respiratórias crônicas.
 
 Os indicadores de NO2 foram baixados do Atmosphere Data Store do Copernicus e processados para fornecer três indicadores diários para os municípios brasileiros:
 
--   Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de NO2 de todas as células que intersectam o município são promediados.
--   Valores máximos: para cada limite municipal e dia, os valores horários máximos de NO2 de todas as células que intersectam o município são promediados.
--   Valores médios: para cada limite municipal e dia, os valores horários médios de NO2 de todas as células que intersectam o município são promediados.
+- Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de NO2 de todas as células que intersectam o município são promediados.
+- Valores máximos: para cada limite municipal e dia, os valores horários máximos de NO2 de todas as células que intersectam o município são promediados.
+- Valores médios: para cada limite municipal e dia, os valores horários médios de NO2 de todas as células que intersectam o município são promediados.
 
 Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos computacionais usados para criar as bases estão disponíveis abertamente [aqui](https://github.com/rfsaldanha/camsdata).
 
 As bases estão disponíveis para baixar aqui:
 
--  2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18642048-green.svg)](https://doi.org/10.5281/zenodo.18642048)
--  jan 2025 - ago 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18623369-green.svg)](https://doi.org/10.5281/zenodo.18623369)
+- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046390-green.svg)](https://doi.org/10.5281/zenodo.22046390)
+- 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049389-green.svg)](https://doi.org/10.5281/zenodo.22049389)
 
 ## O3
 
@@ -75,16 +75,16 @@ O ozônio (O3) ao nível do solo é um componente importante do smog e um poluen
 
 Os indicadores de O3 foram baixados do Atmosphere Data Store do Copernicus e processados para fornecer três indicadores diários para os municípios brasileiros:
 
--   Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de O3 de todas as células que intersectam o município são promediados.
--   Valores máximos: para cada limite municipal e dia, os valores horários máximos de O3 de todas as células que intersectam o município são promediados.
--   Valores médios: para cada limite municipal e dia, os valores horários médios de O3 de todas as células que intersectam o município são promediados.
+- Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de O3 de todas as células que intersectam o município são promediados.
+- Valores máximos: para cada limite municipal e dia, os valores horários máximos de O3 de todas as células que intersectam o município são promediados.
+- Valores médios: para cada limite municipal e dia, os valores horários médios de O3 de todas as células que intersectam o município são promediados.
 
 Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos computacionais usados para criar as bases estão disponíveis abertamente [aqui](https://github.com/rfsaldanha/camsdata).
 
 As bases estão disponíveis para baixar aqui:
 
--  2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18641945-green.svg)](https://doi.org/10.5281/zenodo.18641945)
--  jan 2025 - ago 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18623357-green.svg)](https://doi.org/10.5281/zenodo.18623357)
+- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046462-green.svg)](https://doi.org/10.5281/zenodo.22046462)
+- 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049403-green.svg)](https://doi.org/10.5281/zenodo.22049403)
 
 ## SO2
 
@@ -92,13 +92,13 @@ O dióxido de enxofre (SO2) é um gás tóxico produzido principalmente pela que
 
 Os indicadores de SO2 foram baixados do Atmosphere Data Store do Copernicus e processados para fornecer três indicadores diários para os municípios brasileiros:
 
--   Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de SO2 de todas as células que intersectam o município são promediados.
--   Valores máximos: para cada limite municipal e dia, os valores horários máximos de SO2 de todas as células que intersectam o município são promediados.
--   Valores médios: para cada limite municipal e dia, os valores horários médios de SO2 de todas as células que intersectam o município são promediados.
+- Valores mínimos: para cada limite municipal e dia, os valores horários mínimos de SO2 de todas as células que intersectam o município são promediados.
+- Valores máximos: para cada limite municipal e dia, os valores horários máximos de SO2 de todas as células que intersectam o município são promediados.
+- Valores médios: para cada limite municipal e dia, os valores horários médios de SO2 de todas as células que intersectam o município são promediados.
 
 Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos computacionais usados para criar as bases estão disponíveis abertamente [aqui](https://github.com/rfsaldanha/camsdata).
 
 As bases estão disponíveis para baixar aqui:
 
--  2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18642198-green.svg)](https://doi.org/10.5281/zenodo.18642198)
--  jan 2025 - ago 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.18623351-green.svg)](https://doi.org/10.5281/zenodo.18623351)
+- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049144-green.svg)](https://doi.org/10.5281/zenodo.22049144)
+- 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049419-green.svg)](https://doi.org/10.5281/zenodo.22049419)
