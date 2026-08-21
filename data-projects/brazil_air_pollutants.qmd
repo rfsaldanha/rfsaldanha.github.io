@@ -27,12 +27,12 @@ As bases estão disponíveis para baixar aqui:
 
 ### PM 2.5
 
-- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046144-green.svg)](https://doi.org/10.5281/zenodo.22046144)
+- 11 de maio de 2019 - 2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046144-green.svg)](https://doi.org/10.5281/zenodo.22046144)
 - 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049365-green.svg)](https://doi.org/10.5281/zenodo.22049365)
 
 ### PM 10
 
-- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046233-green.svg)](https://doi.org/10.5281/zenodo.22046233)
+- 11 de maio de 2019 - 2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046233-green.svg)](https://doi.org/10.5281/zenodo.22046233)
 - 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049378-green.svg)](https://doi.org/10.5281/zenodo.22049378)
 
 ## CO
@@ -49,7 +49,7 @@ Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos comp
 
 As bases estão disponíveis para baixar aqui:
 
-- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046238-green.svg)](https://doi.org/10.5281/zenodo.22046238)
+- 11 de maio de 2019 - 2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046238-green.svg)](https://doi.org/10.5281/zenodo.22046238)
 - 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049380-green.svg)](https://doi.org/10.5281/zenodo.22049380)
 
 ## NO2
@@ -66,7 +66,7 @@ Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos comp
 
 As bases estão disponíveis para baixar aqui:
 
-- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046390-green.svg)](https://doi.org/10.5281/zenodo.22046390)
+- 11 de maio de 2019 - 2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046390-green.svg)](https://doi.org/10.5281/zenodo.22046390)
 - 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049389-green.svg)](https://doi.org/10.5281/zenodo.22049389)
 
 ## O3
@@ -83,7 +83,7 @@ Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos comp
 
 As bases estão disponíveis para baixar aqui:
 
-- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046462-green.svg)](https://doi.org/10.5281/zenodo.22046462)
+- 11 de maio de 2019 - 2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22046462-green.svg)](https://doi.org/10.5281/zenodo.22046462)
 - 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049403-green.svg)](https://doi.org/10.5281/zenodo.22049403)
 
 ## SO2
@@ -100,5 +100,5 @@ Esses indicadores são apresentados nos formatos Parquet e CSV. Os códigos comp
 
 As bases estão disponíveis para baixar aqui:
 
-- 2003-2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049144-green.svg)](https://doi.org/10.5281/zenodo.22049144)
+- 11 de maio de 2019 - 2024: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049144-green.svg)](https://doi.org/10.5281/zenodo.22049144)
 - 2025: [![](https://img.shields.io/badge/baixar-10.5281/zenodo.22049419-green.svg)](https://doi.org/10.5281/zenodo.22049419)
