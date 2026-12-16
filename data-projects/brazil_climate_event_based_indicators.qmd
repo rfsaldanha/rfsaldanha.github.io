@@ -521,7 +521,7 @@ library(gt)
 # Carregar indicadores baseados em eventos e filtrar o ano
 zen_file(18612340, "prec_monthly_indi_n1981_2010.parquet") |>
   open_dataset() |>
-  filter(code_muni == 5001102) |>
+  filter(code_muni == 1600204) |>
   filter(year == 2025) |>
   select(-code_muni, -year) |>
   collect() |>
@@ -546,14 +546,14 @@ zen_file(18612340, "prec_monthly_indi_n1981_2010.parquet") |>
 ws_data <- zen_file(18390794, "wind_speed_mean_mean_2025.parquet") |>
   open_dataset() |>
   filter(name == "wind_speed_mean_mean") |>
-  filter(code_muni == 1600204) |>
+  filter(code_muni == 2905206) |>
   select(-name) |>
   collect()
 
 # Normais climatológicas
 ws_normal <- zen_file(18612340, "ws_monthly_normal_n1981_2010.parquet") |>
   open_dataset() |>
-  filter(code_muni == 1600204) |>
+  filter(code_muni == 2905206) |>
   collect()
 ```
 
@@ -608,7 +608,7 @@ library(gt)
 # Carregar indicadores baseados em eventos e filtrar o ano
 zen_file(18612340, "ws_monthly_indi_n1981_2010.parquet") |>
   open_dataset() |>
-  filter(code_muni == 5001102) |>
+  filter(code_muni == 2905206) |>
   filter(year == 2025) |>
   select(-code_muni, -year) |>
   collect() |>
