@@ -3173,7 +3173,7 @@ Importante
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Carregar indicadores baseados em eventos e filtrar o ano</span></span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a><span class="fu">zen_file</span>(<span class="dv">18612340</span>, <span class="st">"prec_monthly_indi_n1981_2010.parquet"</span>) <span class="sc">|&gt;</span></span>
 <span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">open_dataset</span>() <span class="sc">|&gt;</span></span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">5001102</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">1600204</span>) <span class="sc">|&gt;</span></span>
 <span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(year <span class="sc">==</span> <span class="dv">2025</span>) <span class="sc">|&gt;</span></span>
 <span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>code_muni, <span class="sc">-</span>year) <span class="sc">|&gt;</span></span>
 <span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>() <span class="sc">|&gt;</span></span>
@@ -3185,23 +3185,23 @@ Importante
 <span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="cgodtsthrt" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#cgodtsthrt table {
+<div id="sjwdifdqlh" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#sjwdifdqlh table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#cgodtsthrt thead, #cgodtsthrt tbody, #cgodtsthrt tfoot, #cgodtsthrt tr, #cgodtsthrt td, #cgodtsthrt th {
+#sjwdifdqlh thead, #sjwdifdqlh tbody, #sjwdifdqlh tfoot, #sjwdifdqlh tr, #sjwdifdqlh td, #sjwdifdqlh th {
   border-style: none;
 }
 
-#cgodtsthrt p {
+#sjwdifdqlh p {
   margin: 0;
   padding: 0;
 }
 
-#cgodtsthrt .gt_table {
+#sjwdifdqlh .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3227,12 +3227,12 @@ Importante
   border-left-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_caption {
+#sjwdifdqlh .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#cgodtsthrt .gt_title {
+#sjwdifdqlh .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3244,7 +3244,7 @@ Importante
   border-bottom-width: 0;
 }
 
-#cgodtsthrt .gt_subtitle {
+#sjwdifdqlh .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3256,7 +3256,7 @@ Importante
   border-top-width: 0;
 }
 
-#cgodtsthrt .gt_heading {
+#sjwdifdqlh .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3268,13 +3268,13 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_bottom_border {
+#sjwdifdqlh .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_col_headings {
+#sjwdifdqlh .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3289,7 +3289,7 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_col_heading {
+#sjwdifdqlh .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3309,7 +3309,7 @@ Importante
   overflow-x: hidden;
 }
 
-#cgodtsthrt .gt_column_spanner_outer {
+#sjwdifdqlh .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3321,15 +3321,15 @@ Importante
   padding-right: 4px;
 }
 
-#cgodtsthrt .gt_column_spanner_outer:first-child {
+#sjwdifdqlh .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#cgodtsthrt .gt_column_spanner_outer:last-child {
+#sjwdifdqlh .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#cgodtsthrt .gt_column_spanner {
+#sjwdifdqlh .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3341,11 +3341,11 @@ Importante
   width: 100%;
 }
 
-#cgodtsthrt .gt_spanner_row {
+#sjwdifdqlh .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#cgodtsthrt .gt_group_heading {
+#sjwdifdqlh .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3371,7 +3371,7 @@ Importante
   text-align: left;
 }
 
-#cgodtsthrt .gt_empty_group_heading {
+#sjwdifdqlh .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3386,15 +3386,15 @@ Importante
   vertical-align: middle;
 }
 
-#cgodtsthrt .gt_from_md > :first-child {
+#sjwdifdqlh .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#cgodtsthrt .gt_from_md > :last-child {
+#sjwdifdqlh .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#cgodtsthrt .gt_row {
+#sjwdifdqlh .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3413,7 +3413,7 @@ Importante
   overflow-x: hidden;
 }
 
-#cgodtsthrt .gt_stub {
+#sjwdifdqlh .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3426,7 +3426,7 @@ Importante
   padding-right: 5px;
 }
 
-#cgodtsthrt .gt_stub_row_group {
+#sjwdifdqlh .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3440,15 +3440,15 @@ Importante
   vertical-align: top;
 }
 
-#cgodtsthrt .gt_row_group_first td {
+#sjwdifdqlh .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#cgodtsthrt .gt_row_group_first th {
+#sjwdifdqlh .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#cgodtsthrt .gt_summary_row {
+#sjwdifdqlh .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3458,16 +3458,16 @@ Importante
   padding-right: 5px;
 }
 
-#cgodtsthrt .gt_first_summary_row {
+#sjwdifdqlh .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_first_summary_row.thick {
+#sjwdifdqlh .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#cgodtsthrt .gt_last_summary_row {
+#sjwdifdqlh .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3477,7 +3477,7 @@ Importante
   border-bottom-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_grand_summary_row {
+#sjwdifdqlh .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3487,7 +3487,7 @@ Importante
   padding-right: 5px;
 }
 
-#cgodtsthrt .gt_first_grand_summary_row {
+#sjwdifdqlh .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3497,7 +3497,7 @@ Importante
   border-top-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_last_grand_summary_row_top {
+#sjwdifdqlh .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3507,11 +3507,11 @@ Importante
   border-bottom-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_striped {
+#sjwdifdqlh .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#cgodtsthrt .gt_table_body {
+#sjwdifdqlh .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3520,7 +3520,7 @@ Importante
   border-bottom-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_footnotes {
+#sjwdifdqlh .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3534,7 +3534,7 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_footnote {
+#sjwdifdqlh .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3543,7 +3543,7 @@ Importante
   padding-right: 5px;
 }
 
-#cgodtsthrt .gt_sourcenotes {
+#sjwdifdqlh .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3557,7 +3557,7 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#cgodtsthrt .gt_sourcenote {
+#sjwdifdqlh .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3565,72 +3565,72 @@ Importante
   padding-right: 5px;
 }
 
-#cgodtsthrt .gt_left {
+#sjwdifdqlh .gt_left {
   text-align: left;
 }
 
-#cgodtsthrt .gt_center {
+#sjwdifdqlh .gt_center {
   text-align: center;
 }
 
-#cgodtsthrt .gt_right {
+#sjwdifdqlh .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#cgodtsthrt .gt_font_normal {
+#sjwdifdqlh .gt_font_normal {
   font-weight: normal;
 }
 
-#cgodtsthrt .gt_font_bold {
+#sjwdifdqlh .gt_font_bold {
   font-weight: bold;
 }
 
-#cgodtsthrt .gt_font_italic {
+#sjwdifdqlh .gt_font_italic {
   font-style: italic;
 }
 
-#cgodtsthrt .gt_super {
+#sjwdifdqlh .gt_super {
   font-size: 65%;
 }
 
-#cgodtsthrt .gt_footnote_marks {
+#sjwdifdqlh .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#cgodtsthrt .gt_asterisk {
+#sjwdifdqlh .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#cgodtsthrt .gt_indent_1 {
+#sjwdifdqlh .gt_indent_1 {
   text-indent: 5px;
 }
 
-#cgodtsthrt .gt_indent_2 {
+#sjwdifdqlh .gt_indent_2 {
   text-indent: 10px;
 }
 
-#cgodtsthrt .gt_indent_3 {
+#sjwdifdqlh .gt_indent_3 {
   text-indent: 15px;
 }
 
-#cgodtsthrt .gt_indent_4 {
+#sjwdifdqlh .gt_indent_4 {
   text-indent: 20px;
 }
 
-#cgodtsthrt .gt_indent_5 {
+#sjwdifdqlh .gt_indent_5 {
   text-indent: 25px;
 }
 
-#cgodtsthrt .katex-display {
+#sjwdifdqlh .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#cgodtsthrt div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#sjwdifdqlh div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3672,25 +3672,25 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">1.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">8.68</td>
-<td class="gt_row gt_right" headers="normal_p10">0.47</td>
-<td class="gt_row gt_right" headers="normal_p90">19.71</td>
-<td class="gt_row gt_right" headers="mean">3.15</td>
-<td class="gt_row gt_right" headers="median">1.77</td>
-<td class="gt_row gt_right" headers="sd">3.63</td>
-<td class="gt_row gt_right" headers="se">0.66</td>
-<td class="gt_row gt_right" headers="max">14.70</td>
-<td class="gt_row gt_right" headers="min">0.13</td>
-<td class="gt_row gt_right" headers="p10">0.34</td>
-<td class="gt_row gt_right" headers="p25">0.79</td>
-<td class="gt_row gt_right" headers="p75">4.00</td>
-<td class="gt_row gt_right" headers="p90">7.55</td>
-<td class="gt_row gt_right" headers="rs3">0</td>
-<td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">21</td>
-<td class="gt_row gt_right" headers="p_5">7</td>
-<td class="gt_row gt_right" headers="p_10">2</td>
-<td class="gt_row gt_right" headers="p_50">0</td>
+<td class="gt_row gt_right" headers="normal_mean">10.85</td>
+<td class="gt_row gt_right" headers="normal_p10">2.77</td>
+<td class="gt_row gt_right" headers="normal_p90">18.94</td>
+<td class="gt_row gt_right" headers="mean">12.77</td>
+<td class="gt_row gt_right" headers="median">11.66</td>
+<td class="gt_row gt_right" headers="sd">11.11</td>
+<td class="gt_row gt_right" headers="se">2.03</td>
+<td class="gt_row gt_right" headers="max">51.14</td>
+<td class="gt_row gt_right" headers="min">1.07</td>
+<td class="gt_row gt_right" headers="p10">1.72</td>
+<td class="gt_row gt_right" headers="p25">4.79</td>
+<td class="gt_row gt_right" headers="p75">14.86</td>
+<td class="gt_row gt_right" headers="p90">22.85</td>
+<td class="gt_row gt_right" headers="rs3">12</td>
+<td class="gt_row gt_right" headers="rs5">6</td>
+<td class="gt_row gt_right" headers="p_1">30</td>
+<td class="gt_row gt_right" headers="p_5">22</td>
+<td class="gt_row gt_right" headers="p_10">17</td>
+<td class="gt_row gt_right" headers="p_50">1</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
 <td class="gt_row gt_right" headers="d_3">0</td>
 <td class="gt_row gt_right" headers="d_5">0</td>
@@ -3702,25 +3702,25 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">2.00</td>
 <td class="gt_row gt_right" headers="count">27</td>
-<td class="gt_row gt_right" headers="normal_mean">6.64</td>
-<td class="gt_row gt_right" headers="normal_p10">0.43</td>
-<td class="gt_row gt_right" headers="normal_p90">15.06</td>
-<td class="gt_row gt_right" headers="mean">3.17</td>
-<td class="gt_row gt_right" headers="median">2.28</td>
-<td class="gt_row gt_right" headers="sd">3.97</td>
-<td class="gt_row gt_right" headers="se">0.76</td>
-<td class="gt_row gt_right" headers="max">19.15</td>
-<td class="gt_row gt_right" headers="min">0.07</td>
-<td class="gt_row gt_right" headers="p10">0.29</td>
-<td class="gt_row gt_right" headers="p25">0.75</td>
-<td class="gt_row gt_right" headers="p75">3.85</td>
-<td class="gt_row gt_right" headers="p90">6.93</td>
-<td class="gt_row gt_right" headers="rs3">3</td>
-<td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">19</td>
-<td class="gt_row gt_right" headers="p_5">5</td>
-<td class="gt_row gt_right" headers="p_10">1</td>
-<td class="gt_row gt_right" headers="p_50">0</td>
+<td class="gt_row gt_right" headers="normal_mean">11.14</td>
+<td class="gt_row gt_right" headers="normal_p10">1.99</td>
+<td class="gt_row gt_right" headers="normal_p90">21.83</td>
+<td class="gt_row gt_right" headers="mean">15.88</td>
+<td class="gt_row gt_right" headers="median">13.27</td>
+<td class="gt_row gt_right" headers="sd">13.03</td>
+<td class="gt_row gt_right" headers="se">2.51</td>
+<td class="gt_row gt_right" headers="max">64.85</td>
+<td class="gt_row gt_right" headers="min">0.51</td>
+<td class="gt_row gt_right" headers="p10">2.50</td>
+<td class="gt_row gt_right" headers="p25">8.93</td>
+<td class="gt_row gt_right" headers="p75">21.47</td>
+<td class="gt_row gt_right" headers="p90">26.57</td>
+<td class="gt_row gt_right" headers="rs3">14</td>
+<td class="gt_row gt_right" headers="rs5">11</td>
+<td class="gt_row gt_right" headers="p_1">25</td>
+<td class="gt_row gt_right" headers="p_5">22</td>
+<td class="gt_row gt_right" headers="p_10">19</td>
+<td class="gt_row gt_right" headers="p_50">1</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
 <td class="gt_row gt_right" headers="d_3">0</td>
 <td class="gt_row gt_right" headers="d_5">0</td>
@@ -3732,25 +3732,25 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">3.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">5.71</td>
-<td class="gt_row gt_right" headers="normal_p10">0.25</td>
-<td class="gt_row gt_right" headers="normal_p90">13.44</td>
-<td class="gt_row gt_right" headers="mean">2.10</td>
-<td class="gt_row gt_right" headers="median">1.17</td>
-<td class="gt_row gt_right" headers="sd">2.58</td>
-<td class="gt_row gt_right" headers="se">0.47</td>
-<td class="gt_row gt_right" headers="max">11.25</td>
-<td class="gt_row gt_right" headers="min">0.02</td>
-<td class="gt_row gt_right" headers="p10">0.07</td>
-<td class="gt_row gt_right" headers="p25">0.37</td>
-<td class="gt_row gt_right" headers="p75">3.06</td>
-<td class="gt_row gt_right" headers="p90">4.48</td>
-<td class="gt_row gt_right" headers="rs3">0</td>
-<td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">17</td>
-<td class="gt_row gt_right" headers="p_5">2</td>
-<td class="gt_row gt_right" headers="p_10">1</td>
-<td class="gt_row gt_right" headers="p_50">0</td>
+<td class="gt_row gt_right" headers="normal_mean">9.57</td>
+<td class="gt_row gt_right" headers="normal_p10">1.33</td>
+<td class="gt_row gt_right" headers="normal_p90">17.90</td>
+<td class="gt_row gt_right" headers="mean">15.16</td>
+<td class="gt_row gt_right" headers="median">10.61</td>
+<td class="gt_row gt_right" headers="sd">14.60</td>
+<td class="gt_row gt_right" headers="se">2.67</td>
+<td class="gt_row gt_right" headers="max">66.82</td>
+<td class="gt_row gt_right" headers="min">0.80</td>
+<td class="gt_row gt_right" headers="p10">2.16</td>
+<td class="gt_row gt_right" headers="p25">5.37</td>
+<td class="gt_row gt_right" headers="p75">20.30</td>
+<td class="gt_row gt_right" headers="p90">33.01</td>
+<td class="gt_row gt_right" headers="rs3">11</td>
+<td class="gt_row gt_right" headers="rs5">8</td>
+<td class="gt_row gt_right" headers="p_1">29</td>
+<td class="gt_row gt_right" headers="p_5">23</td>
+<td class="gt_row gt_right" headers="p_10">15</td>
+<td class="gt_row gt_right" headers="p_50">1</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
 <td class="gt_row gt_right" headers="d_3">0</td>
 <td class="gt_row gt_right" headers="d_5">0</td>
@@ -3762,26 +3762,26 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">4.00</td>
 <td class="gt_row gt_right" headers="count">29</td>
-<td class="gt_row gt_right" headers="normal_mean">3.19</td>
-<td class="gt_row gt_right" headers="normal_p10">0.00</td>
-<td class="gt_row gt_right" headers="normal_p90">10.02</td>
-<td class="gt_row gt_right" headers="mean">5.30</td>
-<td class="gt_row gt_right" headers="median">2.90</td>
-<td class="gt_row gt_right" headers="sd">5.95</td>
-<td class="gt_row gt_right" headers="se">1.10</td>
-<td class="gt_row gt_right" headers="max">18.28</td>
-<td class="gt_row gt_right" headers="min">0.06</td>
-<td class="gt_row gt_right" headers="p10">0.22</td>
-<td class="gt_row gt_right" headers="p25">0.60</td>
-<td class="gt_row gt_right" headers="p75">8.44</td>
-<td class="gt_row gt_right" headers="p90">15.37</td>
-<td class="gt_row gt_right" headers="rs3">5</td>
-<td class="gt_row gt_right" headers="rs5">5</td>
-<td class="gt_row gt_right" headers="p_1">19</td>
-<td class="gt_row gt_right" headers="p_5">11</td>
-<td class="gt_row gt_right" headers="p_10">7</td>
-<td class="gt_row gt_right" headers="p_50">0</td>
-<td class="gt_row gt_right" headers="p_100">0</td>
+<td class="gt_row gt_right" headers="normal_mean">10.79</td>
+<td class="gt_row gt_right" headers="normal_p10">1.95</td>
+<td class="gt_row gt_right" headers="normal_p90">19.17</td>
+<td class="gt_row gt_right" headers="mean">16.45</td>
+<td class="gt_row gt_right" headers="median">13.15</td>
+<td class="gt_row gt_right" headers="sd">21.74</td>
+<td class="gt_row gt_right" headers="se">4.04</td>
+<td class="gt_row gt_right" headers="max">122.01</td>
+<td class="gt_row gt_right" headers="min">1.38</td>
+<td class="gt_row gt_right" headers="p10">3.62</td>
+<td class="gt_row gt_right" headers="p25">6.53</td>
+<td class="gt_row gt_right" headers="p75">19.25</td>
+<td class="gt_row gt_right" headers="p90">25.92</td>
+<td class="gt_row gt_right" headers="rs3">9</td>
+<td class="gt_row gt_right" headers="rs5">6</td>
+<td class="gt_row gt_right" headers="p_1">29</td>
+<td class="gt_row gt_right" headers="p_5">23</td>
+<td class="gt_row gt_right" headers="p_10">16</td>
+<td class="gt_row gt_right" headers="p_50">1</td>
+<td class="gt_row gt_right" headers="p_100">1</td>
 <td class="gt_row gt_right" headers="d_3">0</td>
 <td class="gt_row gt_right" headers="d_5">0</td>
 <td class="gt_row gt_right" headers="d_10">0</td>
@@ -3792,28 +3792,28 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">5.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">2.85</td>
-<td class="gt_row gt_right" headers="normal_p10">0.00</td>
-<td class="gt_row gt_right" headers="normal_p90">9.89</td>
-<td class="gt_row gt_right" headers="mean">1.55</td>
-<td class="gt_row gt_right" headers="median">0.00</td>
-<td class="gt_row gt_right" headers="sd">5.93</td>
-<td class="gt_row gt_right" headers="se">1.08</td>
-<td class="gt_row gt_right" headers="max">29.97</td>
-<td class="gt_row gt_right" headers="min">0.00</td>
-<td class="gt_row gt_right" headers="p10">0.00</td>
-<td class="gt_row gt_right" headers="p25">0.00</td>
-<td class="gt_row gt_right" headers="p75">0.15</td>
-<td class="gt_row gt_right" headers="p90">0.53</td>
-<td class="gt_row gt_right" headers="rs3">0</td>
-<td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">2</td>
-<td class="gt_row gt_right" headers="p_5">2</td>
-<td class="gt_row gt_right" headers="p_10">2</td>
-<td class="gt_row gt_right" headers="p_50">0</td>
+<td class="gt_row gt_right" headers="normal_mean">12.54</td>
+<td class="gt_row gt_right" headers="normal_p10">3.22</td>
+<td class="gt_row gt_right" headers="normal_p90">21.56</td>
+<td class="gt_row gt_right" headers="mean">13.97</td>
+<td class="gt_row gt_right" headers="median">12.11</td>
+<td class="gt_row gt_right" headers="sd">10.50</td>
+<td class="gt_row gt_right" headers="se">1.92</td>
+<td class="gt_row gt_right" headers="max">59.39</td>
+<td class="gt_row gt_right" headers="min">2.73</td>
+<td class="gt_row gt_right" headers="p10">4.85</td>
+<td class="gt_row gt_right" headers="p25">8.08</td>
+<td class="gt_row gt_right" headers="p75">16.18</td>
+<td class="gt_row gt_right" headers="p90">21.21</td>
+<td class="gt_row gt_right" headers="rs3">9</td>
+<td class="gt_row gt_right" headers="rs5">7</td>
+<td class="gt_row gt_right" headers="p_1">30</td>
+<td class="gt_row gt_right" headers="p_5">26</td>
+<td class="gt_row gt_right" headers="p_10">18</td>
+<td class="gt_row gt_right" headers="p_50">1</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
-<td class="gt_row gt_right" headers="d_3">3</td>
-<td class="gt_row gt_right" headers="d_5">1</td>
+<td class="gt_row gt_right" headers="d_3">0</td>
+<td class="gt_row gt_right" headers="d_5">0</td>
 <td class="gt_row gt_right" headers="d_10">0</td>
 <td class="gt_row gt_right" headers="d_15">0</td>
 <td class="gt_row gt_right" headers="d_20">0</td>
@@ -3822,27 +3822,27 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">6.00</td>
 <td class="gt_row gt_right" headers="count">29</td>
-<td class="gt_row gt_right" headers="normal_mean">1.53</td>
-<td class="gt_row gt_right" headers="normal_p10">0.00</td>
-<td class="gt_row gt_right" headers="normal_p90">3.84</td>
-<td class="gt_row gt_right" headers="mean">1.04</td>
-<td class="gt_row gt_right" headers="median">0.04</td>
-<td class="gt_row gt_right" headers="sd">3.12</td>
-<td class="gt_row gt_right" headers="se">0.58</td>
-<td class="gt_row gt_right" headers="max">13.98</td>
-<td class="gt_row gt_right" headers="min">0.00</td>
-<td class="gt_row gt_right" headers="p10">0.00</td>
-<td class="gt_row gt_right" headers="p25">0.00</td>
-<td class="gt_row gt_right" headers="p75">0.56</td>
-<td class="gt_row gt_right" headers="p90">0.96</td>
-<td class="gt_row gt_right" headers="rs3">0</td>
+<td class="gt_row gt_right" headers="normal_mean">8.01</td>
+<td class="gt_row gt_right" headers="normal_p10">1.99</td>
+<td class="gt_row gt_right" headers="normal_p90">15.05</td>
+<td class="gt_row gt_right" headers="mean">7.89</td>
+<td class="gt_row gt_right" headers="median">6.29</td>
+<td class="gt_row gt_right" headers="sd">5.32</td>
+<td class="gt_row gt_right" headers="se">0.99</td>
+<td class="gt_row gt_right" headers="max">20.12</td>
+<td class="gt_row gt_right" headers="min">0.85</td>
+<td class="gt_row gt_right" headers="p10">2.02</td>
+<td class="gt_row gt_right" headers="p25">4.20</td>
+<td class="gt_row gt_right" headers="p75">12.35</td>
+<td class="gt_row gt_right" headers="p90">14.44</td>
+<td class="gt_row gt_right" headers="rs3">5</td>
 <td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">3</td>
-<td class="gt_row gt_right" headers="p_5">2</td>
-<td class="gt_row gt_right" headers="p_10">2</td>
+<td class="gt_row gt_right" headers="p_1">28</td>
+<td class="gt_row gt_right" headers="p_5">16</td>
+<td class="gt_row gt_right" headers="p_10">10</td>
 <td class="gt_row gt_right" headers="p_50">0</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
-<td class="gt_row gt_right" headers="d_3">2</td>
+<td class="gt_row gt_right" headers="d_3">0</td>
 <td class="gt_row gt_right" headers="d_5">0</td>
 <td class="gt_row gt_right" headers="d_10">0</td>
 <td class="gt_row gt_right" headers="d_15">0</td>
@@ -3852,59 +3852,59 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">7.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">1.02</td>
-<td class="gt_row gt_right" headers="normal_p10">0.00</td>
-<td class="gt_row gt_right" headers="normal_p90">1.98</td>
-<td class="gt_row gt_right" headers="mean">0.10</td>
-<td class="gt_row gt_right" headers="median">0.00</td>
-<td class="gt_row gt_right" headers="sd">0.51</td>
-<td class="gt_row gt_right" headers="se">0.09</td>
-<td class="gt_row gt_right" headers="max">2.80</td>
-<td class="gt_row gt_right" headers="min">0.00</td>
-<td class="gt_row gt_right" headers="p10">0.00</td>
-<td class="gt_row gt_right" headers="p25">0.00</td>
-<td class="gt_row gt_right" headers="p75">0.00</td>
-<td class="gt_row gt_right" headers="p90">0.00</td>
-<td class="gt_row gt_right" headers="rs3">0</td>
+<td class="gt_row gt_right" headers="normal_mean">5.17</td>
+<td class="gt_row gt_right" headers="normal_p10">0.93</td>
+<td class="gt_row gt_right" headers="normal_p90">10.92</td>
+<td class="gt_row gt_right" headers="mean">4.37</td>
+<td class="gt_row gt_right" headers="median">3.84</td>
+<td class="gt_row gt_right" headers="sd">3.00</td>
+<td class="gt_row gt_right" headers="se">0.55</td>
+<td class="gt_row gt_right" headers="max">11.38</td>
+<td class="gt_row gt_right" headers="min">0.05</td>
+<td class="gt_row gt_right" headers="p10">0.56</td>
+<td class="gt_row gt_right" headers="p25">2.26</td>
+<td class="gt_row gt_right" headers="p75">6.36</td>
+<td class="gt_row gt_right" headers="p90">8.59</td>
+<td class="gt_row gt_right" headers="rs3">3</td>
 <td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">1</td>
-<td class="gt_row gt_right" headers="p_5">0</td>
-<td class="gt_row gt_right" headers="p_10">0</td>
+<td class="gt_row gt_right" headers="p_1">25</td>
+<td class="gt_row gt_right" headers="p_5">11</td>
+<td class="gt_row gt_right" headers="p_10">2</td>
 <td class="gt_row gt_right" headers="p_50">0</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
-<td class="gt_row gt_right" headers="d_3">1</td>
-<td class="gt_row gt_right" headers="d_5">1</td>
-<td class="gt_row gt_right" headers="d_10">1</td>
-<td class="gt_row gt_right" headers="d_15">1</td>
-<td class="gt_row gt_right" headers="d_20">1</td>
-<td class="gt_row gt_right" headers="d_25">1</td>
+<td class="gt_row gt_right" headers="d_3">0</td>
+<td class="gt_row gt_right" headers="d_5">0</td>
+<td class="gt_row gt_right" headers="d_10">0</td>
+<td class="gt_row gt_right" headers="d_15">0</td>
+<td class="gt_row gt_right" headers="d_20">0</td>
+<td class="gt_row gt_right" headers="d_25">0</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_right" headers="month">8.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">1.19</td>
-<td class="gt_row gt_right" headers="normal_p10">0.00</td>
-<td class="gt_row gt_right" headers="normal_p90">2.20</td>
-<td class="gt_row gt_right" headers="mean">0.92</td>
-<td class="gt_row gt_right" headers="median">0.00</td>
-<td class="gt_row gt_right" headers="sd">4.56</td>
-<td class="gt_row gt_right" headers="se">0.83</td>
-<td class="gt_row gt_right" headers="max">25.04</td>
-<td class="gt_row gt_right" headers="min">0.00</td>
-<td class="gt_row gt_right" headers="p10">0.00</td>
-<td class="gt_row gt_right" headers="p25">0.00</td>
-<td class="gt_row gt_right" headers="p75">0.01</td>
-<td class="gt_row gt_right" headers="p90">0.47</td>
-<td class="gt_row gt_right" headers="rs3">0</td>
+<td class="gt_row gt_right" headers="normal_mean">2.59</td>
+<td class="gt_row gt_right" headers="normal_p10">0.33</td>
+<td class="gt_row gt_right" headers="normal_p90">6.26</td>
+<td class="gt_row gt_right" headers="mean">3.89</td>
+<td class="gt_row gt_right" headers="median">2.03</td>
+<td class="gt_row gt_right" headers="sd">4.16</td>
+<td class="gt_row gt_right" headers="se">0.76</td>
+<td class="gt_row gt_right" headers="max">16.11</td>
+<td class="gt_row gt_right" headers="min">0.06</td>
+<td class="gt_row gt_right" headers="p10">0.53</td>
+<td class="gt_row gt_right" headers="p25">1.23</td>
+<td class="gt_row gt_right" headers="p75">5.83</td>
+<td class="gt_row gt_right" headers="p90">9.54</td>
+<td class="gt_row gt_right" headers="rs3">4</td>
 <td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">2</td>
-<td class="gt_row gt_right" headers="p_5">1</td>
-<td class="gt_row gt_right" headers="p_10">1</td>
+<td class="gt_row gt_right" headers="p_1">23</td>
+<td class="gt_row gt_right" headers="p_5">8</td>
+<td class="gt_row gt_right" headers="p_10">3</td>
 <td class="gt_row gt_right" headers="p_50">0</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
-<td class="gt_row gt_right" headers="d_3">2</td>
-<td class="gt_row gt_right" headers="d_5">1</td>
-<td class="gt_row gt_right" headers="d_10">1</td>
+<td class="gt_row gt_right" headers="d_3">0</td>
+<td class="gt_row gt_right" headers="d_5">0</td>
+<td class="gt_row gt_right" headers="d_10">0</td>
 <td class="gt_row gt_right" headers="d_15">0</td>
 <td class="gt_row gt_right" headers="d_20">0</td>
 <td class="gt_row gt_right" headers="d_25">0</td>
@@ -3912,28 +3912,28 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">9.00</td>
 <td class="gt_row gt_right" headers="count">29</td>
-<td class="gt_row gt_right" headers="normal_mean">2.81</td>
-<td class="gt_row gt_right" headers="normal_p10">0.00</td>
-<td class="gt_row gt_right" headers="normal_p90">9.09</td>
-<td class="gt_row gt_right" headers="mean">0.27</td>
-<td class="gt_row gt_right" headers="median">0.00</td>
-<td class="gt_row gt_right" headers="sd">0.75</td>
-<td class="gt_row gt_right" headers="se">0.14</td>
-<td class="gt_row gt_right" headers="max">3.29</td>
-<td class="gt_row gt_right" headers="min">0.00</td>
-<td class="gt_row gt_right" headers="p10">0.00</td>
-<td class="gt_row gt_right" headers="p25">0.00</td>
-<td class="gt_row gt_right" headers="p75">0.03</td>
-<td class="gt_row gt_right" headers="p90">0.76</td>
+<td class="gt_row gt_right" headers="normal_mean">1.15</td>
+<td class="gt_row gt_right" headers="normal_p10">0.11</td>
+<td class="gt_row gt_right" headers="normal_p90">2.55</td>
+<td class="gt_row gt_right" headers="mean">0.58</td>
+<td class="gt_row gt_right" headers="median">0.50</td>
+<td class="gt_row gt_right" headers="sd">0.43</td>
+<td class="gt_row gt_right" headers="se">0.08</td>
+<td class="gt_row gt_right" headers="max">1.52</td>
+<td class="gt_row gt_right" headers="min">0.04</td>
+<td class="gt_row gt_right" headers="p10">0.13</td>
+<td class="gt_row gt_right" headers="p25">0.24</td>
+<td class="gt_row gt_right" headers="p75">0.94</td>
+<td class="gt_row gt_right" headers="p90">1.15</td>
 <td class="gt_row gt_right" headers="rs3">0</td>
 <td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">3</td>
+<td class="gt_row gt_right" headers="p_1">7</td>
 <td class="gt_row gt_right" headers="p_5">0</td>
 <td class="gt_row gt_right" headers="p_10">0</td>
 <td class="gt_row gt_right" headers="p_50">0</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
-<td class="gt_row gt_right" headers="d_3">4</td>
-<td class="gt_row gt_right" headers="d_5">1</td>
+<td class="gt_row gt_right" headers="d_3">0</td>
+<td class="gt_row gt_right" headers="d_5">0</td>
 <td class="gt_row gt_right" headers="d_10">0</td>
 <td class="gt_row gt_right" headers="d_15">0</td>
 <td class="gt_row gt_right" headers="d_20">0</td>
@@ -3942,24 +3942,24 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">10.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">4.73</td>
-<td class="gt_row gt_right" headers="normal_p10">0.00</td>
-<td class="gt_row gt_right" headers="normal_p90">14.63</td>
-<td class="gt_row gt_right" headers="mean">2.15</td>
-<td class="gt_row gt_right" headers="median">0.31</td>
-<td class="gt_row gt_right" headers="sd">3.98</td>
-<td class="gt_row gt_right" headers="se">0.73</td>
-<td class="gt_row gt_right" headers="max">18.32</td>
-<td class="gt_row gt_right" headers="min">0.00</td>
-<td class="gt_row gt_right" headers="p10">0.01</td>
-<td class="gt_row gt_right" headers="p25">0.03</td>
-<td class="gt_row gt_right" headers="p75">2.08</td>
-<td class="gt_row gt_right" headers="p90">7.41</td>
+<td class="gt_row gt_right" headers="normal_mean">1.26</td>
+<td class="gt_row gt_right" headers="normal_p10">0.10</td>
+<td class="gt_row gt_right" headers="normal_p90">2.89</td>
+<td class="gt_row gt_right" headers="mean">0.72</td>
+<td class="gt_row gt_right" headers="median">0.61</td>
+<td class="gt_row gt_right" headers="sd">0.50</td>
+<td class="gt_row gt_right" headers="se">0.09</td>
+<td class="gt_row gt_right" headers="max">1.75</td>
+<td class="gt_row gt_right" headers="min">0.02</td>
+<td class="gt_row gt_right" headers="p10">0.19</td>
+<td class="gt_row gt_right" headers="p25">0.34</td>
+<td class="gt_row gt_right" headers="p75">1.13</td>
+<td class="gt_row gt_right" headers="p90">1.43</td>
 <td class="gt_row gt_right" headers="rs3">0</td>
 <td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">10</td>
-<td class="gt_row gt_right" headers="p_5">5</td>
-<td class="gt_row gt_right" headers="p_10">1</td>
+<td class="gt_row gt_right" headers="p_1">8</td>
+<td class="gt_row gt_right" headers="p_5">0</td>
+<td class="gt_row gt_right" headers="p_10">0</td>
 <td class="gt_row gt_right" headers="p_50">0</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
 <td class="gt_row gt_right" headers="d_3">0</td>
@@ -3972,27 +3972,27 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">11.00</td>
 <td class="gt_row gt_right" headers="count">29</td>
-<td class="gt_row gt_right" headers="normal_mean">6.01</td>
-<td class="gt_row gt_right" headers="normal_p10">0.02</td>
-<td class="gt_row gt_right" headers="normal_p90">16.21</td>
-<td class="gt_row gt_right" headers="mean">4.04</td>
-<td class="gt_row gt_right" headers="median">0.14</td>
-<td class="gt_row gt_right" headers="sd">9.36</td>
-<td class="gt_row gt_right" headers="se">1.74</td>
-<td class="gt_row gt_right" headers="max">39.31</td>
-<td class="gt_row gt_right" headers="min">0.00</td>
-<td class="gt_row gt_right" headers="p10">0.00</td>
-<td class="gt_row gt_right" headers="p25">0.01</td>
-<td class="gt_row gt_right" headers="p75">2.06</td>
-<td class="gt_row gt_right" headers="p90">14.92</td>
+<td class="gt_row gt_right" headers="normal_mean">2.96</td>
+<td class="gt_row gt_right" headers="normal_p10">0.24</td>
+<td class="gt_row gt_right" headers="normal_p90">7.81</td>
+<td class="gt_row gt_right" headers="mean">1.22</td>
+<td class="gt_row gt_right" headers="median">1.04</td>
+<td class="gt_row gt_right" headers="sd">0.88</td>
+<td class="gt_row gt_right" headers="se">0.16</td>
+<td class="gt_row gt_right" headers="max">3.78</td>
+<td class="gt_row gt_right" headers="min">0.13</td>
+<td class="gt_row gt_right" headers="p10">0.22</td>
+<td class="gt_row gt_right" headers="p25">0.53</td>
+<td class="gt_row gt_right" headers="p75">1.83</td>
+<td class="gt_row gt_right" headers="p90">2.09</td>
 <td class="gt_row gt_right" headers="rs3">0</td>
 <td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">10</td>
-<td class="gt_row gt_right" headers="p_5">4</td>
-<td class="gt_row gt_right" headers="p_10">4</td>
+<td class="gt_row gt_right" headers="p_1">15</td>
+<td class="gt_row gt_right" headers="p_5">0</td>
+<td class="gt_row gt_right" headers="p_10">0</td>
 <td class="gt_row gt_right" headers="p_50">0</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
-<td class="gt_row gt_right" headers="d_3">1</td>
+<td class="gt_row gt_right" headers="d_3">0</td>
 <td class="gt_row gt_right" headers="d_5">0</td>
 <td class="gt_row gt_right" headers="d_10">0</td>
 <td class="gt_row gt_right" headers="d_15">0</td>
@@ -4002,25 +4002,25 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">12.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">7.76</td>
-<td class="gt_row gt_right" headers="normal_p10">0.23</td>
-<td class="gt_row gt_right" headers="normal_p90">17.82</td>
-<td class="gt_row gt_right" headers="mean">7.08</td>
-<td class="gt_row gt_right" headers="median">2.46</td>
-<td class="gt_row gt_right" headers="sd">11.00</td>
-<td class="gt_row gt_right" headers="se">2.01</td>
-<td class="gt_row gt_right" headers="max">41.39</td>
-<td class="gt_row gt_right" headers="min">0.16</td>
-<td class="gt_row gt_right" headers="p10">0.41</td>
-<td class="gt_row gt_right" headers="p25">0.93</td>
-<td class="gt_row gt_right" headers="p75">5.87</td>
-<td class="gt_row gt_right" headers="p90">29.58</td>
-<td class="gt_row gt_right" headers="rs3">4</td>
-<td class="gt_row gt_right" headers="rs5">0</td>
-<td class="gt_row gt_right" headers="p_1">22</td>
-<td class="gt_row gt_right" headers="p_5">11</td>
-<td class="gt_row gt_right" headers="p_10">5</td>
-<td class="gt_row gt_right" headers="p_50">0</td>
+<td class="gt_row gt_right" headers="normal_mean">7.16</td>
+<td class="gt_row gt_right" headers="normal_p10">1.29</td>
+<td class="gt_row gt_right" headers="normal_p90">14.08</td>
+<td class="gt_row gt_right" headers="mean">9.84</td>
+<td class="gt_row gt_right" headers="median">8.25</td>
+<td class="gt_row gt_right" headers="sd">10.50</td>
+<td class="gt_row gt_right" headers="se">1.92</td>
+<td class="gt_row gt_right" headers="max">50.91</td>
+<td class="gt_row gt_right" headers="min">0.01</td>
+<td class="gt_row gt_right" headers="p10">0.44</td>
+<td class="gt_row gt_right" headers="p25">2.02</td>
+<td class="gt_row gt_right" headers="p75">14.12</td>
+<td class="gt_row gt_right" headers="p90">18.62</td>
+<td class="gt_row gt_right" headers="rs3">17</td>
+<td class="gt_row gt_right" headers="rs5">13</td>
+<td class="gt_row gt_right" headers="p_1">23</td>
+<td class="gt_row gt_right" headers="p_5">20</td>
+<td class="gt_row gt_right" headers="p_10">12</td>
+<td class="gt_row gt_right" headers="p_50">1</td>
 <td class="gt_row gt_right" headers="p_100">0</td>
 <td class="gt_row gt_right" headers="d_3">0</td>
 <td class="gt_row gt_right" headers="d_5">0</td>
@@ -4048,14 +4048,14 @@ Importante
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>ws_data <span class="ot">&lt;-</span> <span class="fu">zen_file</span>(<span class="dv">18390794</span>, <span class="st">"wind_speed_mean_mean_2025.parquet"</span>) <span class="sc">|&gt;</span></span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">open_dataset</span>() <span class="sc">|&gt;</span></span>
 <span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(name <span class="sc">==</span> <span class="st">"wind_speed_mean_mean"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">1600204</span>) <span class="sc">|&gt;</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">2905206</span>) <span class="sc">|&gt;</span></span>
 <span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>name) <span class="sc">|&gt;</span></span>
 <span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>()</span>
 <span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Normais climatológicas</span></span>
 <span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>ws_normal <span class="ot">&lt;-</span> <span class="fu">zen_file</span>(<span class="dv">18612340</span>, <span class="st">"ws_monthly_normal_n1981_2010.parquet"</span>) <span class="sc">|&gt;</span></span>
 <span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">open_dataset</span>() <span class="sc">|&gt;</span></span>
-<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">1600204</span>) <span class="sc">|&gt;</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">2905206</span>) <span class="sc">|&gt;</span></span>
 <span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
@@ -4115,7 +4115,7 @@ Importante
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Carregar indicadores baseados em eventos e filtrar o ano</span></span>
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="fu">zen_file</span>(<span class="dv">18612340</span>, <span class="st">"ws_monthly_indi_n1981_2010.parquet"</span>) <span class="sc">|&gt;</span></span>
 <span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">open_dataset</span>() <span class="sc">|&gt;</span></span>
-<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">5001102</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(code_muni <span class="sc">==</span> <span class="dv">2905206</span>) <span class="sc">|&gt;</span></span>
 <span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(year <span class="sc">==</span> <span class="dv">2025</span>) <span class="sc">|&gt;</span></span>
 <span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>code_muni, <span class="sc">-</span>year) <span class="sc">|&gt;</span></span>
 <span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>() <span class="sc">|&gt;</span></span>
@@ -4127,23 +4127,23 @@ Importante
 <span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="icascexfzx" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#icascexfzx table {
+<div id="mafhhbevyt" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#mafhhbevyt table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#icascexfzx thead, #icascexfzx tbody, #icascexfzx tfoot, #icascexfzx tr, #icascexfzx td, #icascexfzx th {
+#mafhhbevyt thead, #mafhhbevyt tbody, #mafhhbevyt tfoot, #mafhhbevyt tr, #mafhhbevyt td, #mafhhbevyt th {
   border-style: none;
 }
 
-#icascexfzx p {
+#mafhhbevyt p {
   margin: 0;
   padding: 0;
 }
 
-#icascexfzx .gt_table {
+#mafhhbevyt .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -4169,12 +4169,12 @@ Importante
   border-left-color: #D3D3D3;
 }
 
-#icascexfzx .gt_caption {
+#mafhhbevyt .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#icascexfzx .gt_title {
+#mafhhbevyt .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -4186,7 +4186,7 @@ Importante
   border-bottom-width: 0;
 }
 
-#icascexfzx .gt_subtitle {
+#mafhhbevyt .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -4198,7 +4198,7 @@ Importante
   border-top-width: 0;
 }
 
-#icascexfzx .gt_heading {
+#mafhhbevyt .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -4210,13 +4210,13 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#icascexfzx .gt_bottom_border {
+#mafhhbevyt .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#icascexfzx .gt_col_headings {
+#mafhhbevyt .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4231,7 +4231,7 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#icascexfzx .gt_col_heading {
+#mafhhbevyt .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4251,7 +4251,7 @@ Importante
   overflow-x: hidden;
 }
 
-#icascexfzx .gt_column_spanner_outer {
+#mafhhbevyt .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4263,15 +4263,15 @@ Importante
   padding-right: 4px;
 }
 
-#icascexfzx .gt_column_spanner_outer:first-child {
+#mafhhbevyt .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#icascexfzx .gt_column_spanner_outer:last-child {
+#mafhhbevyt .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#icascexfzx .gt_column_spanner {
+#mafhhbevyt .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -4283,11 +4283,11 @@ Importante
   width: 100%;
 }
 
-#icascexfzx .gt_spanner_row {
+#mafhhbevyt .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#icascexfzx .gt_group_heading {
+#mafhhbevyt .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4313,7 +4313,7 @@ Importante
   text-align: left;
 }
 
-#icascexfzx .gt_empty_group_heading {
+#mafhhbevyt .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -4328,15 +4328,15 @@ Importante
   vertical-align: middle;
 }
 
-#icascexfzx .gt_from_md > :first-child {
+#mafhhbevyt .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#icascexfzx .gt_from_md > :last-child {
+#mafhhbevyt .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#icascexfzx .gt_row {
+#mafhhbevyt .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4355,7 +4355,7 @@ Importante
   overflow-x: hidden;
 }
 
-#icascexfzx .gt_stub {
+#mafhhbevyt .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4368,7 +4368,7 @@ Importante
   padding-right: 5px;
 }
 
-#icascexfzx .gt_stub_row_group {
+#mafhhbevyt .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4382,15 +4382,15 @@ Importante
   vertical-align: top;
 }
 
-#icascexfzx .gt_row_group_first td {
+#mafhhbevyt .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#icascexfzx .gt_row_group_first th {
+#mafhhbevyt .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#icascexfzx .gt_summary_row {
+#mafhhbevyt .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4400,16 +4400,16 @@ Importante
   padding-right: 5px;
 }
 
-#icascexfzx .gt_first_summary_row {
+#mafhhbevyt .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#icascexfzx .gt_first_summary_row.thick {
+#mafhhbevyt .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#icascexfzx .gt_last_summary_row {
+#mafhhbevyt .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4419,7 +4419,7 @@ Importante
   border-bottom-color: #D3D3D3;
 }
 
-#icascexfzx .gt_grand_summary_row {
+#mafhhbevyt .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4429,7 +4429,7 @@ Importante
   padding-right: 5px;
 }
 
-#icascexfzx .gt_first_grand_summary_row {
+#mafhhbevyt .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4439,7 +4439,7 @@ Importante
   border-top-color: #D3D3D3;
 }
 
-#icascexfzx .gt_last_grand_summary_row_top {
+#mafhhbevyt .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4449,11 +4449,11 @@ Importante
   border-bottom-color: #D3D3D3;
 }
 
-#icascexfzx .gt_striped {
+#mafhhbevyt .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#icascexfzx .gt_table_body {
+#mafhhbevyt .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4462,7 +4462,7 @@ Importante
   border-bottom-color: #D3D3D3;
 }
 
-#icascexfzx .gt_footnotes {
+#mafhhbevyt .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4476,7 +4476,7 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#icascexfzx .gt_footnote {
+#mafhhbevyt .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4485,7 +4485,7 @@ Importante
   padding-right: 5px;
 }
 
-#icascexfzx .gt_sourcenotes {
+#mafhhbevyt .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4499,7 +4499,7 @@ Importante
   border-right-color: #D3D3D3;
 }
 
-#icascexfzx .gt_sourcenote {
+#mafhhbevyt .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4507,72 +4507,72 @@ Importante
   padding-right: 5px;
 }
 
-#icascexfzx .gt_left {
+#mafhhbevyt .gt_left {
   text-align: left;
 }
 
-#icascexfzx .gt_center {
+#mafhhbevyt .gt_center {
   text-align: center;
 }
 
-#icascexfzx .gt_right {
+#mafhhbevyt .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#icascexfzx .gt_font_normal {
+#mafhhbevyt .gt_font_normal {
   font-weight: normal;
 }
 
-#icascexfzx .gt_font_bold {
+#mafhhbevyt .gt_font_bold {
   font-weight: bold;
 }
 
-#icascexfzx .gt_font_italic {
+#mafhhbevyt .gt_font_italic {
   font-style: italic;
 }
 
-#icascexfzx .gt_super {
+#mafhhbevyt .gt_super {
   font-size: 65%;
 }
 
-#icascexfzx .gt_footnote_marks {
+#mafhhbevyt .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#icascexfzx .gt_asterisk {
+#mafhhbevyt .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#icascexfzx .gt_indent_1 {
+#mafhhbevyt .gt_indent_1 {
   text-indent: 5px;
 }
 
-#icascexfzx .gt_indent_2 {
+#mafhhbevyt .gt_indent_2 {
   text-indent: 10px;
 }
 
-#icascexfzx .gt_indent_3 {
+#mafhhbevyt .gt_indent_3 {
   text-indent: 15px;
 }
 
-#icascexfzx .gt_indent_4 {
+#mafhhbevyt .gt_indent_4 {
   text-indent: 20px;
 }
 
-#icascexfzx .gt_indent_5 {
+#mafhhbevyt .gt_indent_5 {
   text-indent: 25px;
 }
 
-#icascexfzx .katex-display {
+#mafhhbevyt .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#icascexfzx div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#mafhhbevyt div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -4618,29 +4618,29 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">1.00</td>
 <td class="gt_row gt_right" headers="count">31</td>
-<td class="gt_row gt_right" headers="normal_mean">5.15</td>
-<td class="gt_row gt_right" headers="normal_p10">2.29</td>
-<td class="gt_row gt_right" headers="normal_p90">8.50</td>
-<td class="gt_row gt_right" headers="mean">4.59</td>
-<td class="gt_row gt_right" headers="median">4.11</td>
-<td class="gt_row gt_right" headers="sd">2.08</td>
-<td class="gt_row gt_right" headers="se">0.37</td>
-<td class="gt_row gt_right" headers="max">9.96</td>
-<td class="gt_row gt_right" headers="min">1.26</td>
-<td class="gt_row gt_right" headers="p10">2.36</td>
-<td class="gt_row gt_right" headers="p25">2.87</td>
-<td class="gt_row gt_right" headers="p75">6.12</td>
-<td class="gt_row gt_right" headers="p90">6.65</td>
-<td class="gt_row gt_right" headers="l_u2_3">16</td>
-<td class="gt_row gt_right" headers="l_u2_5">5</td>
-<td class="gt_row gt_right" headers="h_u2_3">8</td>
-<td class="gt_row gt_right" headers="h_u2_5">5</td>
+<td class="gt_row gt_right" headers="normal_mean">6.83</td>
+<td class="gt_row gt_right" headers="normal_p10">2.22</td>
+<td class="gt_row gt_right" headers="normal_p90">11.29</td>
+<td class="gt_row gt_right" headers="mean">5.01</td>
+<td class="gt_row gt_right" headers="median">5.72</td>
+<td class="gt_row gt_right" headers="sd">2.62</td>
+<td class="gt_row gt_right" headers="se">0.47</td>
+<td class="gt_row gt_right" headers="max">9.46</td>
+<td class="gt_row gt_right" headers="min">0.62</td>
+<td class="gt_row gt_right" headers="p10">1.80</td>
+<td class="gt_row gt_right" headers="p25">2.54</td>
+<td class="gt_row gt_right" headers="p75">6.79</td>
+<td class="gt_row gt_right" headers="p90">7.51</td>
+<td class="gt_row gt_right" headers="l_u2_3">22</td>
+<td class="gt_row gt_right" headers="l_u2_5">22</td>
+<td class="gt_row gt_right" headers="h_u2_3">3</td>
+<td class="gt_row gt_right" headers="h_u2_5">0</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">1.00</td>
-<td class="gt_row gt_right" headers="b2">10.00</td>
-<td class="gt_row gt_right" headers="b3">7.00</td>
-<td class="gt_row gt_right" headers="b4">11.00</td>
-<td class="gt_row gt_right" headers="b5">2.00</td>
+<td class="gt_row gt_right" headers="b1">2.00</td>
+<td class="gt_row gt_right" headers="b2">7.00</td>
+<td class="gt_row gt_right" headers="b3">5.00</td>
+<td class="gt_row gt_right" headers="b4">13.00</td>
+<td class="gt_row gt_right" headers="b5">3.00</td>
 <td class="gt_row gt_right" headers="b6">0.00</td>
 <td class="gt_row gt_right" headers="b7">0.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
@@ -4652,30 +4652,30 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">2.00</td>
 <td class="gt_row gt_right" headers="count">28</td>
-<td class="gt_row gt_right" headers="normal_mean">4.64</td>
-<td class="gt_row gt_right" headers="normal_p10">1.91</td>
-<td class="gt_row gt_right" headers="normal_p90">7.87</td>
-<td class="gt_row gt_right" headers="mean">5.65</td>
-<td class="gt_row gt_right" headers="median">5.76</td>
-<td class="gt_row gt_right" headers="sd">2.34</td>
-<td class="gt_row gt_right" headers="se">0.44</td>
-<td class="gt_row gt_right" headers="max">10.43</td>
-<td class="gt_row gt_right" headers="min">1.35</td>
-<td class="gt_row gt_right" headers="p10">1.69</td>
-<td class="gt_row gt_right" headers="p25">4.49</td>
-<td class="gt_row gt_right" headers="p75">7.14</td>
-<td class="gt_row gt_right" headers="p90">8.42</td>
-<td class="gt_row gt_right" headers="l_u2_3">7</td>
-<td class="gt_row gt_right" headers="l_u2_5">7</td>
-<td class="gt_row gt_right" headers="h_u2_3">20</td>
-<td class="gt_row gt_right" headers="h_u2_5">20</td>
+<td class="gt_row gt_right" headers="normal_mean">7.83</td>
+<td class="gt_row gt_right" headers="normal_p10">2.25</td>
+<td class="gt_row gt_right" headers="normal_p90">12.22</td>
+<td class="gt_row gt_right" headers="mean">10.31</td>
+<td class="gt_row gt_right" headers="median">10.84</td>
+<td class="gt_row gt_right" headers="sd">2.07</td>
+<td class="gt_row gt_right" headers="se">0.39</td>
+<td class="gt_row gt_right" headers="max">13.31</td>
+<td class="gt_row gt_right" headers="min">3.50</td>
+<td class="gt_row gt_right" headers="p10">7.97</td>
+<td class="gt_row gt_right" headers="p25">9.18</td>
+<td class="gt_row gt_right" headers="p75">11.64</td>
+<td class="gt_row gt_right" headers="p90">11.94</td>
+<td class="gt_row gt_right" headers="l_u2_3">2</td>
+<td class="gt_row gt_right" headers="l_u2_5">2</td>
+<td class="gt_row gt_right" headers="h_u2_3">25</td>
+<td class="gt_row gt_right" headers="h_u2_5">25</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">3.00</td>
-<td class="gt_row gt_right" headers="b2">1.00</td>
-<td class="gt_row gt_right" headers="b3">5.00</td>
-<td class="gt_row gt_right" headers="b4">12.00</td>
-<td class="gt_row gt_right" headers="b5">5.00</td>
-<td class="gt_row gt_right" headers="b6">0.00</td>
+<td class="gt_row gt_right" headers="b1">0.00</td>
+<td class="gt_row gt_right" headers="b2">0.00</td>
+<td class="gt_row gt_right" headers="b3">1.00</td>
+<td class="gt_row gt_right" headers="b4">2.00</td>
+<td class="gt_row gt_right" headers="b5">9.00</td>
+<td class="gt_row gt_right" headers="b6">15.00</td>
 <td class="gt_row gt_right" headers="b7">0.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
@@ -4686,31 +4686,31 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">3.00</td>
 <td class="gt_row gt_right" headers="count">31</td>
-<td class="gt_row gt_right" headers="normal_mean">4.11</td>
-<td class="gt_row gt_right" headers="normal_p10">1.67</td>
-<td class="gt_row gt_right" headers="normal_p90">6.86</td>
-<td class="gt_row gt_right" headers="mean">4.10</td>
-<td class="gt_row gt_right" headers="median">4.33</td>
-<td class="gt_row gt_right" headers="sd">1.50</td>
-<td class="gt_row gt_right" headers="se">0.27</td>
-<td class="gt_row gt_right" headers="max">6.23</td>
-<td class="gt_row gt_right" headers="min">0.95</td>
-<td class="gt_row gt_right" headers="p10">1.81</td>
-<td class="gt_row gt_right" headers="p25">3.41</td>
-<td class="gt_row gt_right" headers="p75">5.12</td>
-<td class="gt_row gt_right" headers="p90">6.09</td>
-<td class="gt_row gt_right" headers="l_u2_3">3</td>
+<td class="gt_row gt_right" headers="normal_mean">7.11</td>
+<td class="gt_row gt_right" headers="normal_p10">2.06</td>
+<td class="gt_row gt_right" headers="normal_p90">11.67</td>
+<td class="gt_row gt_right" headers="mean">9.52</td>
+<td class="gt_row gt_right" headers="median">9.24</td>
+<td class="gt_row gt_right" headers="sd">3.15</td>
+<td class="gt_row gt_right" headers="se">0.57</td>
+<td class="gt_row gt_right" headers="max">15.08</td>
+<td class="gt_row gt_right" headers="min">2.77</td>
+<td class="gt_row gt_right" headers="p10">5.75</td>
+<td class="gt_row gt_right" headers="p25">8.00</td>
+<td class="gt_row gt_right" headers="p75">11.29</td>
+<td class="gt_row gt_right" headers="p90">13.90</td>
+<td class="gt_row gt_right" headers="l_u2_3">7</td>
 <td class="gt_row gt_right" headers="l_u2_5">0</td>
-<td class="gt_row gt_right" headers="h_u2_3">13</td>
-<td class="gt_row gt_right" headers="h_u2_5">13</td>
+<td class="gt_row gt_right" headers="h_u2_3">24</td>
+<td class="gt_row gt_right" headers="h_u2_5">21</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">2.00</td>
-<td class="gt_row gt_right" headers="b2">5.00</td>
-<td class="gt_row gt_right" headers="b3">16.00</td>
+<td class="gt_row gt_right" headers="b1">0.00</td>
+<td class="gt_row gt_right" headers="b2">1.00</td>
+<td class="gt_row gt_right" headers="b3">1.00</td>
 <td class="gt_row gt_right" headers="b4">6.00</td>
-<td class="gt_row gt_right" headers="b5">0.00</td>
-<td class="gt_row gt_right" headers="b6">0.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
+<td class="gt_row gt_right" headers="b5">13.00</td>
+<td class="gt_row gt_right" headers="b6">5.00</td>
+<td class="gt_row gt_right" headers="b7">4.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
@@ -4720,30 +4720,30 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">4.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">5.14</td>
-<td class="gt_row gt_right" headers="normal_p10">2.29</td>
-<td class="gt_row gt_right" headers="normal_p90">8.07</td>
-<td class="gt_row gt_right" headers="mean">4.24</td>
-<td class="gt_row gt_right" headers="median">4.20</td>
-<td class="gt_row gt_right" headers="sd">2.12</td>
-<td class="gt_row gt_right" headers="se">0.39</td>
-<td class="gt_row gt_right" headers="max">10.54</td>
-<td class="gt_row gt_right" headers="min">0.82</td>
-<td class="gt_row gt_right" headers="p10">1.85</td>
-<td class="gt_row gt_right" headers="p25">2.76</td>
-<td class="gt_row gt_right" headers="p75">5.12</td>
-<td class="gt_row gt_right" headers="p90">6.84</td>
-<td class="gt_row gt_right" headers="l_u2_3">22</td>
-<td class="gt_row gt_right" headers="l_u2_5">21</td>
-<td class="gt_row gt_right" headers="h_u2_3">5</td>
-<td class="gt_row gt_right" headers="h_u2_5">5</td>
+<td class="gt_row gt_right" headers="normal_mean">8.81</td>
+<td class="gt_row gt_right" headers="normal_p10">3.67</td>
+<td class="gt_row gt_right" headers="normal_p90">12.48</td>
+<td class="gt_row gt_right" headers="mean">7.29</td>
+<td class="gt_row gt_right" headers="median">7.16</td>
+<td class="gt_row gt_right" headers="sd">3.64</td>
+<td class="gt_row gt_right" headers="se">0.67</td>
+<td class="gt_row gt_right" headers="max">12.81</td>
+<td class="gt_row gt_right" headers="min">1.05</td>
+<td class="gt_row gt_right" headers="p10">2.24</td>
+<td class="gt_row gt_right" headers="p25">4.52</td>
+<td class="gt_row gt_right" headers="p75">10.83</td>
+<td class="gt_row gt_right" headers="p90">11.86</td>
+<td class="gt_row gt_right" headers="l_u2_3">18</td>
+<td class="gt_row gt_right" headers="l_u2_5">18</td>
+<td class="gt_row gt_right" headers="h_u2_3">11</td>
+<td class="gt_row gt_right" headers="h_u2_5">4</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">3.00</td>
-<td class="gt_row gt_right" headers="b2">7.00</td>
-<td class="gt_row gt_right" headers="b3">13.00</td>
-<td class="gt_row gt_right" headers="b4">5.00</td>
-<td class="gt_row gt_right" headers="b5">1.00</td>
-<td class="gt_row gt_right" headers="b6">0.00</td>
+<td class="gt_row gt_right" headers="b1">1.00</td>
+<td class="gt_row gt_right" headers="b2">4.00</td>
+<td class="gt_row gt_right" headers="b3">5.00</td>
+<td class="gt_row gt_right" headers="b4">8.00</td>
+<td class="gt_row gt_right" headers="b5">4.00</td>
+<td class="gt_row gt_right" headers="b6">8.00</td>
 <td class="gt_row gt_right" headers="b7">0.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
@@ -4754,31 +4754,31 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">5.00</td>
 <td class="gt_row gt_right" headers="count">31</td>
-<td class="gt_row gt_right" headers="normal_mean">6.02</td>
-<td class="gt_row gt_right" headers="normal_p10">2.86</td>
-<td class="gt_row gt_right" headers="normal_p90">9.12</td>
-<td class="gt_row gt_right" headers="mean">6.67</td>
-<td class="gt_row gt_right" headers="median">6.35</td>
-<td class="gt_row gt_right" headers="sd">1.93</td>
-<td class="gt_row gt_right" headers="se">0.35</td>
-<td class="gt_row gt_right" headers="max">11.60</td>
-<td class="gt_row gt_right" headers="min">4.28</td>
-<td class="gt_row gt_right" headers="p10">4.57</td>
-<td class="gt_row gt_right" headers="p25">5.02</td>
-<td class="gt_row gt_right" headers="p75">7.98</td>
-<td class="gt_row gt_right" headers="p90">9.07</td>
-<td class="gt_row gt_right" headers="l_u2_3">10</td>
-<td class="gt_row gt_right" headers="l_u2_5">6</td>
-<td class="gt_row gt_right" headers="h_u2_3">15</td>
-<td class="gt_row gt_right" headers="h_u2_5">12</td>
+<td class="gt_row gt_right" headers="normal_mean">9.06</td>
+<td class="gt_row gt_right" headers="normal_p10">4.01</td>
+<td class="gt_row gt_right" headers="normal_p90">12.87</td>
+<td class="gt_row gt_right" headers="mean">11.64</td>
+<td class="gt_row gt_right" headers="median">11.82</td>
+<td class="gt_row gt_right" headers="sd">1.77</td>
+<td class="gt_row gt_right" headers="se">0.32</td>
+<td class="gt_row gt_right" headers="max">14.27</td>
+<td class="gt_row gt_right" headers="min">7.59</td>
+<td class="gt_row gt_right" headers="p10">9.65</td>
+<td class="gt_row gt_right" headers="p25">10.38</td>
+<td class="gt_row gt_right" headers="p75">12.65</td>
+<td class="gt_row gt_right" headers="p90">14.05</td>
+<td class="gt_row gt_right" headers="l_u2_3">0</td>
+<td class="gt_row gt_right" headers="l_u2_5">0</td>
+<td class="gt_row gt_right" headers="h_u2_3">28</td>
+<td class="gt_row gt_right" headers="h_u2_5">28</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
 <td class="gt_row gt_right" headers="b1">0.00</td>
 <td class="gt_row gt_right" headers="b2">0.00</td>
-<td class="gt_row gt_right" headers="b3">11.00</td>
-<td class="gt_row gt_right" headers="b4">11.00</td>
-<td class="gt_row gt_right" headers="b5">7.00</td>
-<td class="gt_row gt_right" headers="b6">1.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
+<td class="gt_row gt_right" headers="b3">0.00</td>
+<td class="gt_row gt_right" headers="b4">1.00</td>
+<td class="gt_row gt_right" headers="b5">8.00</td>
+<td class="gt_row gt_right" headers="b6">15.00</td>
+<td class="gt_row gt_right" headers="b7">6.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
@@ -4788,31 +4788,31 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">6.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">6.53</td>
-<td class="gt_row gt_right" headers="normal_p10">3.30</td>
-<td class="gt_row gt_right" headers="normal_p90">9.75</td>
-<td class="gt_row gt_right" headers="mean">6.13</td>
-<td class="gt_row gt_right" headers="median">6.37</td>
-<td class="gt_row gt_right" headers="sd">2.94</td>
-<td class="gt_row gt_right" headers="se">0.54</td>
-<td class="gt_row gt_right" headers="max">12.50</td>
-<td class="gt_row gt_right" headers="min">1.29</td>
-<td class="gt_row gt_right" headers="p10">2.64</td>
-<td class="gt_row gt_right" headers="p25">3.48</td>
-<td class="gt_row gt_right" headers="p75">8.31</td>
-<td class="gt_row gt_right" headers="p90">9.40</td>
-<td class="gt_row gt_right" headers="l_u2_3">10</td>
-<td class="gt_row gt_right" headers="l_u2_5">0</td>
-<td class="gt_row gt_right" headers="h_u2_3">7</td>
-<td class="gt_row gt_right" headers="h_u2_5">0</td>
+<td class="gt_row gt_right" headers="normal_mean">9.96</td>
+<td class="gt_row gt_right" headers="normal_p10">6.15</td>
+<td class="gt_row gt_right" headers="normal_p90">13.26</td>
+<td class="gt_row gt_right" headers="mean">10.43</td>
+<td class="gt_row gt_right" headers="median">11.38</td>
+<td class="gt_row gt_right" headers="sd">3.52</td>
+<td class="gt_row gt_right" headers="se">0.64</td>
+<td class="gt_row gt_right" headers="max">16.04</td>
+<td class="gt_row gt_right" headers="min">3.10</td>
+<td class="gt_row gt_right" headers="p10">5.70</td>
+<td class="gt_row gt_right" headers="p25">8.05</td>
+<td class="gt_row gt_right" headers="p75">12.71</td>
+<td class="gt_row gt_right" headers="p90">14.27</td>
+<td class="gt_row gt_right" headers="l_u2_3">11</td>
+<td class="gt_row gt_right" headers="l_u2_5">7</td>
+<td class="gt_row gt_right" headers="h_u2_3">18</td>
+<td class="gt_row gt_right" headers="h_u2_5">18</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">2.00</td>
-<td class="gt_row gt_right" headers="b2">5.00</td>
-<td class="gt_row gt_right" headers="b3">3.00</td>
-<td class="gt_row gt_right" headers="b4">11.00</td>
-<td class="gt_row gt_right" headers="b5">7.00</td>
-<td class="gt_row gt_right" headers="b6">1.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
+<td class="gt_row gt_right" headers="b1">0.00</td>
+<td class="gt_row gt_right" headers="b2">1.00</td>
+<td class="gt_row gt_right" headers="b3">1.00</td>
+<td class="gt_row gt_right" headers="b4">4.00</td>
+<td class="gt_row gt_right" headers="b5">6.00</td>
+<td class="gt_row gt_right" headers="b6">11.00</td>
+<td class="gt_row gt_right" headers="b7">5.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
@@ -4822,31 +4822,31 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">7.00</td>
 <td class="gt_row gt_right" headers="count">31</td>
-<td class="gt_row gt_right" headers="normal_mean">7.32</td>
-<td class="gt_row gt_right" headers="normal_p10">3.62</td>
-<td class="gt_row gt_right" headers="normal_p90">10.92</td>
-<td class="gt_row gt_right" headers="mean">6.84</td>
-<td class="gt_row gt_right" headers="median">6.49</td>
-<td class="gt_row gt_right" headers="sd">1.88</td>
-<td class="gt_row gt_right" headers="se">0.34</td>
-<td class="gt_row gt_right" headers="max">11.19</td>
-<td class="gt_row gt_right" headers="min">4.22</td>
-<td class="gt_row gt_right" headers="p10">4.91</td>
-<td class="gt_row gt_right" headers="p25">5.38</td>
-<td class="gt_row gt_right" headers="p75">8.18</td>
-<td class="gt_row gt_right" headers="p90">9.30</td>
-<td class="gt_row gt_right" headers="l_u2_3">18</td>
-<td class="gt_row gt_right" headers="l_u2_5">18</td>
-<td class="gt_row gt_right" headers="h_u2_3">8</td>
-<td class="gt_row gt_right" headers="h_u2_5">0</td>
+<td class="gt_row gt_right" headers="normal_mean">10.62</td>
+<td class="gt_row gt_right" headers="normal_p10">6.63</td>
+<td class="gt_row gt_right" headers="normal_p90">13.76</td>
+<td class="gt_row gt_right" headers="mean">10.44</td>
+<td class="gt_row gt_right" headers="median">10.19</td>
+<td class="gt_row gt_right" headers="sd">2.27</td>
+<td class="gt_row gt_right" headers="se">0.41</td>
+<td class="gt_row gt_right" headers="max">14.33</td>
+<td class="gt_row gt_right" headers="min">3.94</td>
+<td class="gt_row gt_right" headers="p10">8.13</td>
+<td class="gt_row gt_right" headers="p25">9.60</td>
+<td class="gt_row gt_right" headers="p75">11.86</td>
+<td class="gt_row gt_right" headers="p90">13.09</td>
+<td class="gt_row gt_right" headers="l_u2_3">13</td>
+<td class="gt_row gt_right" headers="l_u2_5">0</td>
+<td class="gt_row gt_right" headers="h_u2_3">10</td>
+<td class="gt_row gt_right" headers="h_u2_5">6</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
 <td class="gt_row gt_right" headers="b1">0.00</td>
 <td class="gt_row gt_right" headers="b2">0.00</td>
-<td class="gt_row gt_right" headers="b3">8.00</td>
-<td class="gt_row gt_right" headers="b4">12.00</td>
-<td class="gt_row gt_right" headers="b5">7.00</td>
-<td class="gt_row gt_right" headers="b6">2.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
+<td class="gt_row gt_right" headers="b3">2.00</td>
+<td class="gt_row gt_right" headers="b4">0.00</td>
+<td class="gt_row gt_right" headers="b5">16.00</td>
+<td class="gt_row gt_right" headers="b6">12.00</td>
+<td class="gt_row gt_right" headers="b7">1.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
@@ -4856,31 +4856,31 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">8.00</td>
 <td class="gt_row gt_right" headers="count">31</td>
-<td class="gt_row gt_right" headers="normal_mean">6.86</td>
-<td class="gt_row gt_right" headers="normal_p10">3.03</td>
-<td class="gt_row gt_right" headers="normal_p90">10.67</td>
-<td class="gt_row gt_right" headers="mean">7.84</td>
-<td class="gt_row gt_right" headers="median">7.18</td>
-<td class="gt_row gt_right" headers="sd">2.96</td>
-<td class="gt_row gt_right" headers="se">0.53</td>
-<td class="gt_row gt_right" headers="max">13.25</td>
-<td class="gt_row gt_right" headers="min">2.86</td>
-<td class="gt_row gt_right" headers="p10">3.59</td>
-<td class="gt_row gt_right" headers="p25">6.06</td>
-<td class="gt_row gt_right" headers="p75">10.09</td>
-<td class="gt_row gt_right" headers="p90">11.41</td>
-<td class="gt_row gt_right" headers="l_u2_3">7</td>
-<td class="gt_row gt_right" headers="l_u2_5">0</td>
-<td class="gt_row gt_right" headers="h_u2_3">14</td>
-<td class="gt_row gt_right" headers="h_u2_5">7</td>
+<td class="gt_row gt_right" headers="normal_mean">11.09</td>
+<td class="gt_row gt_right" headers="normal_p10">7.35</td>
+<td class="gt_row gt_right" headers="normal_p90">14.20</td>
+<td class="gt_row gt_right" headers="mean">11.41</td>
+<td class="gt_row gt_right" headers="median">12.39</td>
+<td class="gt_row gt_right" headers="sd">3.01</td>
+<td class="gt_row gt_right" headers="se">0.54</td>
+<td class="gt_row gt_right" headers="max">14.30</td>
+<td class="gt_row gt_right" headers="min">1.78</td>
+<td class="gt_row gt_right" headers="p10">8.78</td>
+<td class="gt_row gt_right" headers="p25">11.01</td>
+<td class="gt_row gt_right" headers="p75">13.23</td>
+<td class="gt_row gt_right" headers="p90">13.73</td>
+<td class="gt_row gt_right" headers="l_u2_3">5</td>
+<td class="gt_row gt_right" headers="l_u2_5">5</td>
+<td class="gt_row gt_right" headers="h_u2_3">20</td>
+<td class="gt_row gt_right" headers="h_u2_5">20</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
 <td class="gt_row gt_right" headers="b1">0.00</td>
 <td class="gt_row gt_right" headers="b2">2.00</td>
-<td class="gt_row gt_right" headers="b3">3.00</td>
-<td class="gt_row gt_right" headers="b4">11.00</td>
-<td class="gt_row gt_right" headers="b5">7.00</td>
-<td class="gt_row gt_right" headers="b6">6.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
+<td class="gt_row gt_right" headers="b3">0.00</td>
+<td class="gt_row gt_right" headers="b4">1.00</td>
+<td class="gt_row gt_right" headers="b5">4.00</td>
+<td class="gt_row gt_right" headers="b6">21.00</td>
+<td class="gt_row gt_right" headers="b7">2.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
@@ -4890,32 +4890,32 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">9.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">6.96</td>
-<td class="gt_row gt_right" headers="normal_p10">3.23</td>
-<td class="gt_row gt_right" headers="normal_p90">10.65</td>
-<td class="gt_row gt_right" headers="mean">7.06</td>
-<td class="gt_row gt_right" headers="median">6.89</td>
-<td class="gt_row gt_right" headers="sd">3.36</td>
-<td class="gt_row gt_right" headers="se">0.61</td>
-<td class="gt_row gt_right" headers="max">17.21</td>
-<td class="gt_row gt_right" headers="min">2.30</td>
-<td class="gt_row gt_right" headers="p10">3.39</td>
-<td class="gt_row gt_right" headers="p25">4.58</td>
-<td class="gt_row gt_right" headers="p75">9.03</td>
-<td class="gt_row gt_right" headers="p90">10.46</td>
-<td class="gt_row gt_right" headers="l_u2_3">10</td>
-<td class="gt_row gt_right" headers="l_u2_5">10</td>
-<td class="gt_row gt_right" headers="h_u2_3">11</td>
-<td class="gt_row gt_right" headers="h_u2_5">11</td>
+<td class="gt_row gt_right" headers="normal_mean">10.96</td>
+<td class="gt_row gt_right" headers="normal_p10">6.09</td>
+<td class="gt_row gt_right" headers="normal_p90">14.62</td>
+<td class="gt_row gt_right" headers="mean">12.73</td>
+<td class="gt_row gt_right" headers="median">12.76</td>
+<td class="gt_row gt_right" headers="sd">2.36</td>
+<td class="gt_row gt_right" headers="se">0.43</td>
+<td class="gt_row gt_right" headers="max">16.99</td>
+<td class="gt_row gt_right" headers="min">8.08</td>
+<td class="gt_row gt_right" headers="p10">9.52</td>
+<td class="gt_row gt_right" headers="p25">11.42</td>
+<td class="gt_row gt_right" headers="p75">14.04</td>
+<td class="gt_row gt_right" headers="p90">16.04</td>
+<td class="gt_row gt_right" headers="l_u2_3">3</td>
+<td class="gt_row gt_right" headers="l_u2_5">0</td>
+<td class="gt_row gt_right" headers="h_u2_3">24</td>
+<td class="gt_row gt_right" headers="h_u2_5">21</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
 <td class="gt_row gt_right" headers="b1">0.00</td>
-<td class="gt_row gt_right" headers="b2">3.00</td>
-<td class="gt_row gt_right" headers="b3">9.00</td>
-<td class="gt_row gt_right" headers="b4">7.00</td>
-<td class="gt_row gt_right" headers="b5">8.00</td>
-<td class="gt_row gt_right" headers="b6">2.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
-<td class="gt_row gt_right" headers="b8">1.00</td>
+<td class="gt_row gt_right" headers="b2">0.00</td>
+<td class="gt_row gt_right" headers="b3">0.00</td>
+<td class="gt_row gt_right" headers="b4">0.00</td>
+<td class="gt_row gt_right" headers="b5">6.00</td>
+<td class="gt_row gt_right" headers="b6">13.00</td>
+<td class="gt_row gt_right" headers="b7">10.00</td>
+<td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
 <td class="gt_row gt_right" headers="b11">0.00</td>
@@ -4924,31 +4924,31 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">10.00</td>
 <td class="gt_row gt_right" headers="count">31</td>
-<td class="gt_row gt_right" headers="normal_mean">5.77</td>
-<td class="gt_row gt_right" headers="normal_p10">2.19</td>
-<td class="gt_row gt_right" headers="normal_p90">9.64</td>
-<td class="gt_row gt_right" headers="mean">7.90</td>
-<td class="gt_row gt_right" headers="median">8.30</td>
-<td class="gt_row gt_right" headers="sd">3.30</td>
-<td class="gt_row gt_right" headers="se">0.59</td>
-<td class="gt_row gt_right" headers="max">13.65</td>
-<td class="gt_row gt_right" headers="min">1.29</td>
-<td class="gt_row gt_right" headers="p10">3.01</td>
-<td class="gt_row gt_right" headers="p25">6.04</td>
-<td class="gt_row gt_right" headers="p75">10.07</td>
-<td class="gt_row gt_right" headers="p90">11.99</td>
-<td class="gt_row gt_right" headers="l_u2_3">3</td>
+<td class="gt_row gt_right" headers="normal_mean">9.69</td>
+<td class="gt_row gt_right" headers="normal_p10">3.72</td>
+<td class="gt_row gt_right" headers="normal_p90">14.28</td>
+<td class="gt_row gt_right" headers="mean">12.76</td>
+<td class="gt_row gt_right" headers="median">13.14</td>
+<td class="gt_row gt_right" headers="sd">2.73</td>
+<td class="gt_row gt_right" headers="se">0.49</td>
+<td class="gt_row gt_right" headers="max">16.01</td>
+<td class="gt_row gt_right" headers="min">3.74</td>
+<td class="gt_row gt_right" headers="p10">9.71</td>
+<td class="gt_row gt_right" headers="p25">11.55</td>
+<td class="gt_row gt_right" headers="p75">14.73</td>
+<td class="gt_row gt_right" headers="p90">15.69</td>
+<td class="gt_row gt_right" headers="l_u2_3">0</td>
 <td class="gt_row gt_right" headers="l_u2_5">0</td>
-<td class="gt_row gt_right" headers="h_u2_3">22</td>
-<td class="gt_row gt_right" headers="h_u2_5">16</td>
+<td class="gt_row gt_right" headers="h_u2_3">28</td>
+<td class="gt_row gt_right" headers="h_u2_5">27</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">1.00</td>
-<td class="gt_row gt_right" headers="b2">4.00</td>
+<td class="gt_row gt_right" headers="b1">0.00</td>
+<td class="gt_row gt_right" headers="b2">0.00</td>
 <td class="gt_row gt_right" headers="b3">1.00</td>
-<td class="gt_row gt_right" headers="b4">7.00</td>
-<td class="gt_row gt_right" headers="b5">10.00</td>
-<td class="gt_row gt_right" headers="b6">6.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
+<td class="gt_row gt_right" headers="b4">1.00</td>
+<td class="gt_row gt_right" headers="b5">4.00</td>
+<td class="gt_row gt_right" headers="b6">12.00</td>
+<td class="gt_row gt_right" headers="b7">13.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
@@ -4958,31 +4958,31 @@ Importante
 <tr class="odd">
 <td class="gt_row gt_right" headers="month">11.00</td>
 <td class="gt_row gt_right" headers="count">30</td>
-<td class="gt_row gt_right" headers="normal_mean">5.38</td>
-<td class="gt_row gt_right" headers="normal_p10">1.95</td>
-<td class="gt_row gt_right" headers="normal_p90">9.27</td>
-<td class="gt_row gt_right" headers="mean">5.15</td>
-<td class="gt_row gt_right" headers="median">5.34</td>
-<td class="gt_row gt_right" headers="sd">2.19</td>
-<td class="gt_row gt_right" headers="se">0.40</td>
-<td class="gt_row gt_right" headers="max">11.79</td>
-<td class="gt_row gt_right" headers="min">1.20</td>
-<td class="gt_row gt_right" headers="p10">2.66</td>
-<td class="gt_row gt_right" headers="p25">3.38</td>
-<td class="gt_row gt_right" headers="p75">6.38</td>
-<td class="gt_row gt_right" headers="p90">7.27</td>
-<td class="gt_row gt_right" headers="l_u2_3">9</td>
-<td class="gt_row gt_right" headers="l_u2_5">5</td>
-<td class="gt_row gt_right" headers="h_u2_3">6</td>
-<td class="gt_row gt_right" headers="h_u2_5">6</td>
+<td class="gt_row gt_right" headers="normal_mean">7.65</td>
+<td class="gt_row gt_right" headers="normal_p10">2.39</td>
+<td class="gt_row gt_right" headers="normal_p90">12.67</td>
+<td class="gt_row gt_right" headers="mean">6.71</td>
+<td class="gt_row gt_right" headers="median">4.60</td>
+<td class="gt_row gt_right" headers="sd">4.40</td>
+<td class="gt_row gt_right" headers="se">0.80</td>
+<td class="gt_row gt_right" headers="max">14.64</td>
+<td class="gt_row gt_right" headers="min">0.95</td>
+<td class="gt_row gt_right" headers="p10">1.97</td>
+<td class="gt_row gt_right" headers="p25">3.28</td>
+<td class="gt_row gt_right" headers="p75">11.05</td>
+<td class="gt_row gt_right" headers="p90">12.18</td>
+<td class="gt_row gt_right" headers="l_u2_3">18</td>
+<td class="gt_row gt_right" headers="l_u2_5">15</td>
+<td class="gt_row gt_right" headers="h_u2_3">10</td>
+<td class="gt_row gt_right" headers="h_u2_5">8</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">1.00</td>
-<td class="gt_row gt_right" headers="b2">7.00</td>
-<td class="gt_row gt_right" headers="b3">8.00</td>
-<td class="gt_row gt_right" headers="b4">11.00</td>
-<td class="gt_row gt_right" headers="b5">1.00</td>
-<td class="gt_row gt_right" headers="b6">1.00</td>
-<td class="gt_row gt_right" headers="b7">0.00</td>
+<td class="gt_row gt_right" headers="b1">2.00</td>
+<td class="gt_row gt_right" headers="b2">6.00</td>
+<td class="gt_row gt_right" headers="b3">7.00</td>
+<td class="gt_row gt_right" headers="b4">2.00</td>
+<td class="gt_row gt_right" headers="b5">3.00</td>
+<td class="gt_row gt_right" headers="b6">6.00</td>
+<td class="gt_row gt_right" headers="b7">2.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
 <td class="gt_row gt_right" headers="b10">0.00</td>
@@ -4992,30 +4992,30 @@ Importante
 <tr class="even">
 <td class="gt_row gt_right" headers="month">12.00</td>
 <td class="gt_row gt_right" headers="count">31</td>
-<td class="gt_row gt_right" headers="normal_mean">5.32</td>
-<td class="gt_row gt_right" headers="normal_p10">2.10</td>
-<td class="gt_row gt_right" headers="normal_p90">8.82</td>
-<td class="gt_row gt_right" headers="mean">6.17</td>
-<td class="gt_row gt_right" headers="median">6.48</td>
-<td class="gt_row gt_right" headers="sd">2.77</td>
-<td class="gt_row gt_right" headers="se">0.50</td>
-<td class="gt_row gt_right" headers="max">11.82</td>
-<td class="gt_row gt_right" headers="min">0.98</td>
-<td class="gt_row gt_right" headers="p10">2.86</td>
-<td class="gt_row gt_right" headers="p25">3.91</td>
-<td class="gt_row gt_right" headers="p75">7.75</td>
-<td class="gt_row gt_right" headers="p90">9.74</td>
-<td class="gt_row gt_right" headers="l_u2_3">13</td>
-<td class="gt_row gt_right" headers="l_u2_5">5</td>
-<td class="gt_row gt_right" headers="h_u2_3">17</td>
-<td class="gt_row gt_right" headers="h_u2_5">17</td>
+<td class="gt_row gt_right" headers="normal_mean">6.49</td>
+<td class="gt_row gt_right" headers="normal_p10">1.93</td>
+<td class="gt_row gt_right" headers="normal_p90">11.46</td>
+<td class="gt_row gt_right" headers="mean">5.44</td>
+<td class="gt_row gt_right" headers="median">4.91</td>
+<td class="gt_row gt_right" headers="sd">3.57</td>
+<td class="gt_row gt_right" headers="se">0.64</td>
+<td class="gt_row gt_right" headers="max">11.98</td>
+<td class="gt_row gt_right" headers="min">0.33</td>
+<td class="gt_row gt_right" headers="p10">1.00</td>
+<td class="gt_row gt_right" headers="p25">2.57</td>
+<td class="gt_row gt_right" headers="p75">8.20</td>
+<td class="gt_row gt_right" headers="p90">10.88</td>
+<td class="gt_row gt_right" headers="l_u2_3">21</td>
+<td class="gt_row gt_right" headers="l_u2_5">21</td>
+<td class="gt_row gt_right" headers="h_u2_3">9</td>
+<td class="gt_row gt_right" headers="h_u2_5">9</td>
 <td class="gt_row gt_right" headers="b0">0.00</td>
-<td class="gt_row gt_right" headers="b1">1.00</td>
+<td class="gt_row gt_right" headers="b1">6.00</td>
 <td class="gt_row gt_right" headers="b2">3.00</td>
-<td class="gt_row gt_right" headers="b3">7.00</td>
-<td class="gt_row gt_right" headers="b4">11.00</td>
-<td class="gt_row gt_right" headers="b5">5.00</td>
-<td class="gt_row gt_right" headers="b6">2.00</td>
+<td class="gt_row gt_right" headers="b3">8.00</td>
+<td class="gt_row gt_right" headers="b4">4.00</td>
+<td class="gt_row gt_right" headers="b5">4.00</td>
+<td class="gt_row gt_right" headers="b6">4.00</td>
 <td class="gt_row gt_right" headers="b7">0.00</td>
 <td class="gt_row gt_right" headers="b8">0.00</td>
 <td class="gt_row gt_right" headers="b9">0.00</td>
